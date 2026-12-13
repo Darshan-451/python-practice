@@ -1,0 +1,6 @@
+nums=[5,6,8,25,34,45]
+largest=nums[0]  #nums[0] means the first element of the list.
+for num in nums:
+    if num>largest:  #We compare the current number with the largest number.
+        largest=num
+print("largest number",largest)

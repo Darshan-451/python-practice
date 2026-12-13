@@ -1,0 +1,14 @@
+# nums=[10,20,30,10,30,40]  
+# unique=[]                  #  Create an empty list to store unique numbers.
+# for num in nums:           # Take each number from the original list one by one.
+#     if num not in unique:   # Check if the number is already present in the unique list.
+#         unique.append(num)  # If the number is not present, add it to the result list.
+# print("after removing the duplicates",unique)  # Print the result list after removing duplicates.
+
+
+nums=[10,20,10,30,40,50,20]
+result=[]
+for num in nums:
+    if num not in result:
+        result.append(num)
+print("after removing the duplicate elements", result)

@@ -1,0 +1,11 @@
+num=int(input("Enter a number:"))  #int() converts the input into an integer.
+original=num                      # The variable original is used to store the original number entered by the user for later comparison.
+reverse=0                         # The variable reverse is initialized to 0. It will be used to store the reversed number.
+while num>0:                        # The loop continues until the number becomes 0.
+    digit=num%10                  # The modulus operator % is used to get the last digit of the number.
+    reverse=reverse*10+digit       # The last digit is added to the reverse number after shifting the previous digits to the left by multiplying by 10.
+    num=num//10
+if original==reverse:
+        print("palindrome")
+else:
+        print("not palindrome")

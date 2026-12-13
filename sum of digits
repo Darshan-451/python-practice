@@ -1,0 +1,16 @@
+# num=int(input("Enter a number:"))  #int() converts the input into an integer.
+# sum_digits = 0                     # The variable sum_digits is initialized to 0. It will be used to store the sum of the digits of the number.
+# while num > 0:                     #The loop continues until the number becomes 0.
+#     digits=num%10                   # The modulus operator % is used to get the last digit of the number.
+#     sum_digits=sum_digits+digits    # The last digit is added to the sum of digits.
+#     num=num//10                      # The floor division operator // is used to remove the last digit from the number by dividing it by 10.
+# print("sum_digits:", sum_digits)
+
+num=int(input("enter a number:"))
+sum_digits = 0
+while num > 0:
+    digits=num % 10
+    sum_digits=sum_digits + digits
+    num= num // 10
+print("sum_digits:",sum_digits)
+
